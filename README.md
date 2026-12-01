@@ -273,14 +273,11 @@ implementation.
                           Documentation           exception handling and
                                                   documentation.
 
-  **Member 9**            **Application Interface **Main menu, user input,
-                          and Navigation**        feature navigation, input
-                                                  validation and exit control.**
+  Member 9                Application Interface    Main menu, user input, feature navigation,
+                          and Navigation           input validation and exit control.
+                                                                                                 
+           
   ------------------------------------------------------------------------------
-
-*Replace Member 1--Member 9 with the actual team members' names where
-required. Each member has a primary responsibility, and all members
-should be prepared to explain the complete program.*
 
 ## ⚠️ Limitations
 
