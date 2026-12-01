@@ -273,9 +273,9 @@ implementation.
                           Documentation           exception handling and
                                                   documentation.
 
-  Member 9             Application Interface      Main menu, user input,
-                          and Navigation          feature navigation, input
-                                                  validation and exit control.
+  **Member 9**            **Application Interface **Main menu, user input,
+                          and Navigation**        feature navigation, input
+                                                  validation and exit control.**
   ------------------------------------------------------------------------------
 
 *Replace Member 1--Member 9 with the actual team members' names where
@@ -313,3 +313,5 @@ exception handling.
 ------------------------------------------------------------------------
 
 **Developed by Team 7 \| POD 2 Activity -- Activity 7**
+
+**Department:** Information Science and Engineering (ISE)
